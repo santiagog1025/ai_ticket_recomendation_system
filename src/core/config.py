@@ -100,8 +100,10 @@ class Settings(BaseSettings):
 
     # Notion
     NOTION_API_KEY: str = ""
+    NOTION_DATABASE_ID: str = ""  # Main tickets database
     NOTION_TICKETS_DATABASE_ID: str = ""
     NOTION_POLICIES_DATABASE_ID: Optional[str] = None
+    NOTION_WEBHOOK_SECRET: Optional[str] = None  # For webhook signature validation
     NOTION_SYNC_INTERVAL_MINUTES: int = 5
 
     # RAG Settings
